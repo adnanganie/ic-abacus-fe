@@ -578,8 +578,8 @@ const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted }) => {
                   </div>
                   <div>
                     <div className="text-gray-900">Phone</div>
-                    <p className="text-gray-600">+91 98765 43210</p>
-                    <p className="text-gray-600">+91 98765 43211</p>
+                    <p className="text-gray-600">+91 7889401197</p>
+                    <p className="text-gray-600">+91 9797708381</p>
                   </div>
                 </div>
 
@@ -589,8 +589,8 @@ const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted }) => {
                   </div>
                   <div>
                     <div className="text-gray-900">Email</div>
-                    <p className="text-gray-600">info@careerready-abacus.com</p>
-                    <p className="text-gray-600">support@careerready-abacus.com</p>
+                    <p className="text-gray-600">ic@crjk.in</p>
+                    <p className="text-gray-600">icabacusjk@gmail.com</p>
                   </div>
                 </div>
 
@@ -600,8 +600,8 @@ const LandingPage: React.FC<LandingPageProps> = ({ onGetStarted }) => {
                   </div>
                   <div>
                     <div className="text-gray-900">Address</div>
-                    <p className="text-gray-600">123 Education Hub, Sector 62</p>
-                    <p className="text-gray-600">New Delhi - 110001, India</p>
+                    <p className="text-gray-600">Panthachowk Srinagar</p>
+                    <p className="text-gray-600">Jammu & Kashmir - 191101, India</p>
                   </div>
                 </div>
 
